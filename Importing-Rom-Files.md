@@ -8,5 +8,4 @@ the launcher.
 
 Once you have selected a name, emulator (Libretro core or standalone), rom file, and the necessary media files, you are ready to import your game. Just click the button at the bottom that says `Add Game to Nostalgia`.
 
-![](https://media2.giphy.com/media/SP0KlPJ9ns2I81r6OG/giphy.gif)
 
