@@ -6,3 +6,4 @@ It's recommended if you are new to NostalgiaJS that you follow this wiki in a ce
 1. Installing NostalgiaJS
 2. Scraping Media Files
 3. Importing Roms
+4. Adding Steam Games
