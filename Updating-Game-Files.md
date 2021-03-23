@@ -1,5 +1,5 @@
 Games in Nostalgia are stored in what's called JSON format. 
-The files can be located in `/games/{name-of-game}/configs/data.json` <br>or in `steam/games/{name-of-game}/configs/data.json`
+The files can be located in `NostalgiaJS/games/{name-of-game}/configs/data.json` <br>or in `NostalgiaJS/steam/games/{name-of-game}/configs/data.json`
 
 These files typically look like this 
 ```json
