@@ -3,7 +3,9 @@ The files can be located in `/games/{name-of-game}/configs/data.json` <br>or in 
 
 These files typically look like this 
 ```json
-{"name":"Super Mario World (U) [!]",
+{
+
+"name":"Super Mario World (U) [!]",
   "rom":"/home/user/roms/snes/Super Mario World (U) [!].smc",
   "emulator":"/home/user/Desktop Development/Git/misc/NostalgiaJS/libretro/cores/snes9x_libretro.so",
   "image":"/home/user/roms/snes/media/screenshots/Super Mario World (U) [!].png",
