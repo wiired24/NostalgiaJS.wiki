@@ -9,3 +9,4 @@ The following wiki pages cover the most common things you would want or need to 
 3. Importing Roms
 4. Adding Steam Games
 5. Updating Game Files
+6. Setting Custom Background
