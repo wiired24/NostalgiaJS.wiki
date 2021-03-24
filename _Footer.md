@@ -10,3 +10,4 @@ The following wiki pages cover the most common things you would want or need to 
 4. Adding Steam Games
 5. Updating Game Files
 6. Setting Custom Background
+7. Removing Game Files
